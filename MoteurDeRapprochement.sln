@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoteurDeRapprochement.App", "MoteurDeRapprochement.App\MoteurDeRapprochement.App.csproj", "{4DAB1F36-C918-42AD-AE01-CCCD60E320C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoteurDeRapprochement.Tests", "MoteurDeRapprochement.Tests\MoteurDeRapprochement.Tests.csproj", "{C56F5468-A20E-4B9A-B26F-DFEA50981631}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{0A99304D-1BBC-4F59-9BE9-49CE6518AEE0}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DAB1F36-C918-42AD-AE01-CCCD60E320C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DAB1F36-C918-42AD-AE01-CCCD60E320C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DAB1F36-C918-42AD-AE01-CCCD60E320C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DAB1F36-C918-42AD-AE01-CCCD60E320C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C56F5468-A20E-4B9A-B26F-DFEA50981631}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C56F5468-A20E-4B9A-B26F-DFEA50981631}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C56F5468-A20E-4B9A-B26F-DFEA50981631}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C56F5468-A20E-4B9A-B26F-DFEA50981631}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87C6D581-8067-4C26-B32D-41A868829D23}
+	EndGlobalSection
+EndGlobal
